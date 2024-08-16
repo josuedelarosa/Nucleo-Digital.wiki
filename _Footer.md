@@ -1,0 +1,1 @@
+![Curso A1, Grupo C](https://github.com/josuedelarosa/Nombre-x-definir/blob/main/foter.jpg)
