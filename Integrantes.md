@@ -9,3 +9,10 @@ This is my [linkedin](https://www.linkedin.com/public-profile/settings?lipi=urn%
 
 ## 2-Juan David Paipa Jaimes
 ### Hello, I'm Juan David Paipa, I'm 19 years old. I'm a systems engineering student at the Industrial University of Santander (Bucaramanga, Colombia), currently in my sixth semester. I'm enthusiastic about artificial intelligence and its application in biomedical imaging. I like to visit shopping areas in the city and visit nearby towns on weekends.
+
+
+
+
+
+## 3-Juan Camilo Robayo Giraldo
+### Hi, I’m Juan Camilo Robayo Giraldo. I’m a Systems Engineering student at UIS, currently in my seventh semester. I’m passionate about web programming and data science. My hobbies include sports and gaming. Besides that, I enjoy watching series and learning languages such as English, Portuguese, and Japanese. This is my [LinkedIn](https://co.linkedin.com/in/juan-camilo-robayo-giraldo-40a81430a)
