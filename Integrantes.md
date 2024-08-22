@@ -22,4 +22,4 @@ This is my [linkedin](https://www.linkedin.com/public-profile/settings?lipi=urn%
 
 
 ## 4-Jonathan Philippe Parra Duran
-### Hi, I’m Jonathan Philippe Parra Duran. I’m 20 years old. I'm a Systems Engineering student at UIS, currently in my sixth semester. I really like the components of a computer, i mean, the processor, graphics, RAM, knowing how they work. My main hobbies are bideoGames and Mangas/Anime. This is my [LinkedIn](www.linkedin.com/in/jonathan-parra-b30622266)
+### Hi, I’m Jonathan Philippe Parra Duran. I’m 20 years old. I'm a Systems Engineering student at UIS, currently in my sixth semester. I really like the components of a computer, i mean, the processor, graphics, RAM, knowing how they work. My main hobbies are VideoGames and Mangas/Anime. This is my [LinkedIn](www.linkedin.com/in/jonathan-parra-b30622266)
