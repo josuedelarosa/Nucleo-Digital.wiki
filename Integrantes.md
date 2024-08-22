@@ -11,7 +11,7 @@ This is my [linkedin](https://www.linkedin.com/public-profile/settings?lipi=urn%
 
 ## 2-Juan David Paipa Jaimes
 ### Hello, I'm Juan David Paipa, I'm 19 years old. I'm a systems engineering student at the Industrial University of Santander (Bucaramanga, Colombia), currently in my sixth semester. I'm enthusiastic about artificial intelligence and its application in biomedical imaging. I like to visit shopping areas in the city and visit nearby towns on weekends.
-
+![](https://github.com/josuedelarosa/Nucleo-Digital/blob/main/2220062%20-%20Juan%20David%20Paipa%20Jaimes.jpg?raw=true)
 
 
 
