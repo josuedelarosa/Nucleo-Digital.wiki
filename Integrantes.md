@@ -26,6 +26,7 @@ Hi, I’m Juan Camilo Robayo Giraldo. I’m a Systems Engineering student at UIS
 
 ## 4 - Jonathan Philippe Parra Duran
 Hi, I’m Jonathan Philippe Parra Duran. I’m 20 years old. I'm a Systems Engineering student at UIS, currently in my sixth semester. I really like the components of a computer, i mean, the processor, graphics, RAM, knowing how they work. My main hobbies are VideoGames and Mangas/Anime. This is my [LinkedIn](www.linkedin.com/in/jonathan-parra-b30622266)
+![](https://github.com/josuedelarosa/Nucleo-Digital/blob/main/Parra.jpg?raw=true)
 
 ## 5 - Josué Rodríguez de la Rosa
 As a Systems Engineering student at Universidad Industrial de Santander since 2020, I am deeply passionate about research in Artificial Intelligence and Data Science. I have been an active member of the **BIVL2ab** research group for the past two years, where I’ve contributed to some projects. My work has led to the publication of a paper presented at the International **EMBC** conference. Besides academics, I enjoy participating in hackathons. I am also enthusiastic about science and continually seek opportunities to expand my understanding of its various disciplines.
