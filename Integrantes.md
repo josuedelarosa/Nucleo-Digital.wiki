@@ -16,3 +16,10 @@ This is my [linkedin](https://www.linkedin.com/public-profile/settings?lipi=urn%
 
 ## 3-Juan Camilo Robayo Giraldo
 ### Hi, I’m Juan Camilo Robayo Giraldo. I’m a Systems Engineering student at UIS, currently in my seventh semester. I’m passionate about web programming and data science. My hobbies include sports and gaming. Besides that, I enjoy watching series and learning languages such as English, Portuguese, and Japanese. This is my [LinkedIn](https://co.linkedin.com/in/juan-camilo-robayo-giraldo-40a81430a)
+
+
+
+
+
+## 4-Jonathan Philippe Parra Duran
+### Hi, I’m Jonathan Philippe Parra Duran. I’m 20 years old. I'm a Systems Engineering student at UIS, currently in my sixth semester. I really like the components of a computer, i mean, the processor, graphics, RAM, knowing how they work. My main hobbies are bideoGames and Mangas/Anime. This is my [LinkedIn](www.linkedin.com/in/jonathan-parra-b30622266)
